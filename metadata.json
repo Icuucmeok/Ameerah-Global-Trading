@@ -1,0 +1,6 @@
+{
+  "name": "Marjan Trade",
+  "description": "Asia-to-Gulf B2B international wholesale export marketplace connecting verified manufacturers across Pakistan, India, China, Nepal, and Bangladesh with importers across Qatar, UAE, Saudi Arabia, Kuwait, Bahrain, and Oman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
